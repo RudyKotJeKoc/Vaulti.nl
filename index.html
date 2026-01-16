@@ -972,10 +972,23 @@
           </div>
 
           <div class="hero-image">
+            <!-- IMAGE PLACEHOLDER: Hero product image
+                 Recommended: High-quality photo of Vaulti piggy bank in multiple colors
+                 Suggested filename: vaulti-hero.webp (with .png fallback)
+                 Dimensions: 600x600px minimum, 1200x1200px for retina
+                 Alt text: "Personalizowana skarbonka Vaulti w różnych kolorach"
+
+                 Replace this placeholder with:
+                 <picture>
+                   <source srcset="/image/vaulti-hero.webp" type="image/webp">
+                   <img src="/image/vaulti-hero.png" alt="Personalizowana skarbonka Vaulti w różnych kolorach"
+                        width="600" height="600" loading="eager" fetchpriority="high" />
+                 </picture>
+            -->
             <picture>
-              <source srcset="https://placehold.co/600x600/161b22/6ee7b7?text=Vaulti+3D" type="image/png">
+              <source srcset="https://placehold.co/600x600/161b22/6ee7b7?text=Vaulti+Hero" type="image/png">
               <img
-                src="https://placehold.co/600x600/161b22/6ee7b7?text=Vaulti+3D"
+                src="https://placehold.co/600x600/161b22/6ee7b7?text=Vaulti+Hero"
                 alt="Personalizowana skarbonka Vaulti w różnych kolorach"
                 width="600"
                 height="600"
@@ -1187,7 +1200,10 @@
         <div class="reviews-carousel">
           <div class="review-card">
             <div class="review-header">
-              <img src="https://i.pravatar.cc/150?img=1" alt="Agnieszka" class="review-avatar" width="48" height="48" loading="lazy"/>
+              <!-- IMAGE PLACEHOLDER: Customer avatar/photo
+                   Suggested filename: avatar-agnieszka.jpg (48x48px)
+                   Replace with: <img src="/image/avatar-agnieszka.jpg" alt="Agnieszka" class="review-avatar" width="48" height="48" loading="lazy"/> -->
+              <img src="https://placehold.co/48x48/161b22/6ee7b7?text=A" alt="Agnieszka" class="review-avatar" width="48" height="48" loading="lazy"/>
               <div>
                 <h4 class="review-name">Agnieszka W.</h4>
                 <div class="review-rating">★★★★★</div>
@@ -1201,7 +1217,10 @@
 
           <div class="review-card">
             <div class="review-header">
-              <img src="https://i.pravatar.cc/150?img=12" alt="Marek" class="review-avatar" width="48" height="48" loading="lazy"/>
+              <!-- IMAGE PLACEHOLDER: Customer avatar/photo
+                   Suggested filename: avatar-marek.jpg (48x48px)
+                   Replace with: <img src="/image/avatar-marek.jpg" alt="Marek" class="review-avatar" width="48" height="48" loading="lazy"/> -->
+              <img src="https://placehold.co/48x48/161b22/6ee7b7?text=M" alt="Marek" class="review-avatar" width="48" height="48" loading="lazy"/>
               <div>
                 <h4 class="review-name">Marek Z.</h4>
                 <div class="review-rating">★★★★★</div>
@@ -1215,7 +1234,10 @@
 
           <div class="review-card">
             <div class="review-header">
-              <img src="https://i.pravatar.cc/150?img=5" alt="Katarzyna" class="review-avatar" width="48" height="48" loading="lazy"/>
+              <!-- IMAGE PLACEHOLDER: Customer avatar/photo
+                   Suggested filename: avatar-katarzyna.jpg (48x48px)
+                   Replace with: <img src="/image/avatar-katarzyna.jpg" alt="Katarzyna" class="review-avatar" width="48" height="48" loading="lazy"/> -->
+              <img src="https://placehold.co/48x48/161b22/6ee7b7?text=K" alt="Katarzyna" class="review-avatar" width="48" height="48" loading="lazy"/>
               <div>
                 <h4 class="review-name">Katarzyna M.</h4>
                 <div class="review-rating">★★★★★</div>
@@ -1263,12 +1285,70 @@
       </div>
     </section>
 
+    <!-- SHIPPING & DELIVERY -->
+    <section class="section" style="background:var(--bg-card);" id="shipping">
+      <div class="container">
+        <h2 class="section-title" data-i18n="shipping.title">Wysyłka i dostawa</h2>
+        <p style="text-align:center;color:var(--text-secondary);margin-bottom:48px;font-size:1.1rem;max-width:700px;margin-left:auto;margin-right:auto;" data-i18n="shipping.subtitle">
+          Dostarczamy Vaulti szybko i bezpiecznie w całej Europie. Twoja personalizowana skarbonka trafia do Ciebie w idealnym stanie.
+        </p>
+
+        <div class="steps-grid">
+          <div class="step-card" style="border:2px solid var(--border-color);">
+            <div class="guarantee-icon" style="font-size:3rem;margin-bottom:16px;">📦</div>
+            <h3 class="step-title" data-i18n="shipping.production.title">Czas produkcji</h3>
+            <p class="step-description" data-i18n="shipping.production.desc">
+              <strong style="color:var(--accent-color-1);">2-3 dni robocze</strong><br/>
+              Każda Vaulti jest drukowana i personalizowana na zamówienie. Grawer laserowy i kontrola jakości zapewniają perfekcyjne wykonanie.
+            </p>
+          </div>
+
+          <div class="step-card" style="border:2px solid var(--border-color);">
+            <div class="guarantee-icon" style="font-size:3rem;margin-bottom:16px;">🚚</div>
+            <h3 class="step-title" data-i18n="shipping.delivery.title">Czas dostawy</h3>
+            <p class="step-description" data-i18n="shipping.delivery.desc">
+              <strong style="color:var(--accent-color-1);">2-4 dni robocze (Standard)</strong><br/>
+              <strong style="color:var(--accent-color-2);">1-2 dni robocze (Express +2€)</strong><br/>
+              Wysyłka z Boxtel, Holandia do całej UE. Śledzenie przesyłki w cenie.
+            </p>
+          </div>
+
+          <div class="step-card" style="border:2px solid var(--border-color);">
+            <div class="guarantee-icon" style="font-size:3rem;margin-bottom:16px;">🌍</div>
+            <h3 class="step-title" data-i18n="shipping.countries.title">Kraje wysyłki</h3>
+            <p class="step-description" data-i18n="shipping.countries.desc">
+              <strong style="color:var(--accent-color-1);">Cała Unia Europejska</strong><br/>
+              Polska, Holandia, Niemcy, Belgia, Francja, Włochy, Hiszpania i inne kraje UE. Dostawy międzynarodowe bez ukrytych kosztów celnych.
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:48px;text-align:center;padding:32px;background:var(--bg-elevated);border-radius:16px;border:1px solid var(--border-color);">
+          <h3 style="font-size:1.5rem;margin-bottom:16px;color:var(--accent-color-1);" data-i18n="shipping.note.title">
+            💡 Ważne informacje
+          </h3>
+          <ul style="list-style:none;padding:0;margin:0;color:var(--text-secondary);line-height:2;">
+            <li data-i18n="shipping.note.1">✓ <strong>Darmowa wysyłka standardowa</strong> przy zamówieniach powyżej 50€</li>
+            <li data-i18n="shipping.note.2">✓ <strong>Dyskretne opakowanie</strong> – prezentowe pudełko z ochronnym wypełnieniem</li>
+            <li data-i18n="shipping.note.3">✓ <strong>Śledzenie przesyłki</strong> – numer trackingowy na email</li>
+            <li data-i18n="shipping.note.4">✓ <strong>Ubezpieczenie</strong> – pełne ubezpieczenie przesyłki w cenie</li>
+            <li data-i18n="shipping.note.5">✓ <strong>Zwroty</strong> – 30 dni na zwrot bez podania przyczyny</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section class="section" id="faq">
       <div class="container">
         <h2 class="section-title" data-i18n="faq.title">Najczęściej zadawane pytania</h2>
 
         <div class="faq-list">
+          <!-- Category 1: Product & Features -->
+          <h3 style="font-size:1.5rem;font-weight:700;margin-top:32px;margin-bottom:16px;color:var(--accent-color-1);" data-i18n="faq.category.product">
+            📦 Produkt i funkcje
+          </h3>
+
           <details class="faq-item" open>
             <summary class="faq-question" data-i18n="faq.q1">
               Jaki lokalizator pasuje do Vaulti?
@@ -1291,42 +1371,6 @@
                 Nie, nie musi. Zabezpieczenie jest całkowicie niewidoczne z zewnątrz. Zostało zaprojektowane
                 tak, aby działało dyskretnie w tle, dając rodzicom spokój ducha, a dziecku radość z posiadania
                 pięknej skarbonki.
-              </p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question" data-i18n="faq.q3">
-              Jak długo trwa dostawa Vaulti?
-            </summary>
-            <div class="faq-answer">
-              <p data-i18n="faq.a3">
-                Standardowo 2-4 dni robocze w całej UE. Możliwa przesyłka ekspresowa (1-2 dni) za dodatkowe 2 €.
-                Wysyłka w ciągu 24h od zamówienia.
-              </p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question" data-i18n="faq.q4">
-              Czy mogę zwrócić Vaulti?
-            </summary>
-            <div class="faq-answer">
-              <p data-i18n="faq.a4">
-                Tak! Masz 30 dni na bezwarunkowy zwrot. Koszt zwrotu pokrywamy my. Wystarczy skontaktować
-                się z naszym zespołem obsługi klienta.
-              </p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question" data-i18n="faq.q5">
-              Czy skarbonka ma gwarancję?
-            </summary>
-            <div class="faq-answer">
-              <p data-i18n="faq.a5">
-                Tak, 12 miesięcy gwarancji producenta Vaulti B.V. na wszystkie wady materiałowe i produkcyjne.
-                W razie problemów wymieniamy bezpłatnie.
               </p>
             </div>
           </details>
@@ -1364,6 +1408,52 @@
               <p data-i18n="faq.a8">
                 18 × 12 × 12 cm (wysokość × szerokość × głębokość). Idealna do schowania na półce,
                 w szufladzie lub pod łóżkiem. Kompaktowa, ale pojemna.
+              </p>
+            </div>
+          </details>
+
+          <!-- Category 2: Shipping & Returns -->
+          <h3 style="font-size:1.5rem;font-weight:700;margin-top:48px;margin-bottom:16px;color:var(--accent-color-1);" data-i18n="faq.category.shipping">
+            🚚 Wysyłka i zwroty
+          </h3>
+
+          <details class="faq-item">
+            <summary class="faq-question" data-i18n="faq.q3">
+              Jak długo trwa dostawa Vaulti?
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="faq.a3">
+                Standardowo 2-4 dni robocze w całej UE. Możliwa przesyłka ekspresowa (1-2 dni) za dodatkowe 2 €.
+                Wysyłka w ciągu 24h od zamówienia.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question" data-i18n="faq.q4">
+              Czy mogę zwrócić Vaulti?
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="faq.a4">
+                Tak! Masz 30 dni na bezwarunkowy zwrot. Koszt zwrotu pokrywamy my. Wystarczy skontaktować
+                się z naszym zespołem obsługi klienta.
+              </p>
+            </div>
+          </details>
+
+          <!-- Category 3: Warranty & Support -->
+          <h3 style="font-size:1.5rem;font-weight:700;margin-top:48px;margin-bottom:16px;color:var(--accent-color-1);" data-i18n="faq.category.warranty">
+            🔧 Gwarancja i wsparcie
+          </h3>
+
+          <details class="faq-item">
+            <summary class="faq-question" data-i18n="faq.q5">
+              Czy skarbonka ma gwarancję?
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="faq.a5">
+                Tak, 12 miesięcy gwarancji producenta Vaulti B.V. na wszystkie wady materiałowe i produkcyjne.
+                W razie problemów wymieniamy bezpłatnie.
               </p>
             </div>
           </details>
@@ -1555,8 +1645,27 @@
         'guarantee.shipping.title': 'Szybka wysyłka',
         'guarantee.shipping.desc': 'Standardowo 2-4 dni robocze w całej UE. Express dostępny za +2 €.',
 
+        // Shipping & Delivery
+        'shipping.title': 'Wysyłka i dostawa',
+        'shipping.subtitle': 'Dostarczamy Vaulti szybko i bezpiecznie w całej Europie. Twoja personalizowana skarbonka trafia do Ciebie w idealnym stanie.',
+        'shipping.production.title': 'Czas produkcji',
+        'shipping.production.desc': '2-3 dni robocze\nKażda Vaulti jest drukowana i personalizowana na zamówienie. Grawer laserowy i kontrola jakości zapewniają perfekcyjne wykonanie.',
+        'shipping.delivery.title': 'Czas dostawy',
+        'shipping.delivery.desc': '2-4 dni robocze (Standard)\n1-2 dni robocze (Express +2€)\nWysyłka z Boxtel, Holandia do całej UE. Śledzenie przesyłki w cenie.',
+        'shipping.countries.title': 'Kraje wysyłki',
+        'shipping.countries.desc': 'Cała Unia Europejska\nPolska, Holandia, Niemcy, Belgia, Francja, Włochy, Hiszpania i inne kraje UE. Dostawy międzynarodowe bez ukrytych kosztów celnych.',
+        'shipping.note.title': '💡 Ważne informacje',
+        'shipping.note.1': '✓ Darmowa wysyłka standardowa przy zamówieniach powyżej 50€',
+        'shipping.note.2': '✓ Dyskretne opakowanie – prezentowe pudełko z ochronnym wypełnieniem',
+        'shipping.note.3': '✓ Śledzenie przesyłki – numer trackingowy na email',
+        'shipping.note.4': '✓ Ubezpieczenie – pełne ubezpieczenie przesyłki w cenie',
+        'shipping.note.5': '✓ Zwroty – 30 dni na zwrot bez podania przyczyny',
+
         // FAQ
         'faq.title': 'Najczęściej zadawane pytania',
+        'faq.category.product': '📦 Produkt i funkcje',
+        'faq.category.shipping': '🚚 Wysyłka i zwroty',
+        'faq.category.warranty': '🔧 Gwarancja i wsparcie',
         'faq.q1': 'Jaki lokalizator pasuje do Vaulti?',
         'faq.a1': 'Do Vaulti pasują lokalizatory Apple AirTag oraz Samsung SmartTag. Skarbonka posiada specjalny, dyskretny slot serwisowy, który umożliwia łatwą wymianę baterii w lokalizatorze bez potrzeby rozbierania całej szkatułki.',
         'faq.q2': 'Czy dziecko musi wiedzieć o lokalizatorze?',
@@ -1674,8 +1783,27 @@
         'guarantee.shipping.title': 'Snelle verzending',
         'guarantee.shipping.desc': 'Standaard 2-4 werkdagen in heel Europa. Express beschikbaar voor +2 €.',
 
+        // Shipping & Delivery
+        'shipping.title': 'Verzending en levering',
+        'shipping.subtitle': 'We leveren Vaulti snel en veilig in heel Europa. Je gepersonaliseerde spaarpot komt in perfecte staat bij je aan.',
+        'shipping.production.title': 'Productietijd',
+        'shipping.production.desc': '2-3 werkdagen\nElke Vaulti wordt op bestelling geprint en gepersonaliseerd. Lasergravure en kwaliteitscontrole zorgen voor perfecte afwerking.',
+        'shipping.delivery.title': 'Levertijd',
+        'shipping.delivery.desc': '2-4 werkdagen (Standaard)\n1-2 werkdagen (Express +2€)\nVerzonden vanuit Boxtel, Nederland naar heel de EU. Tracking inbegrepen.',
+        'shipping.countries.title': 'Verzendlanden',
+        'shipping.countries.desc': 'Hele Europese Unie\nNederland, Polen, Duitsland, België, Frankrijk, Italië, Spanje en andere EU-landen. Internationale leveringen zonder verborgen douanekosten.',
+        'shipping.note.title': '💡 Belangrijke informatie',
+        'shipping.note.1': '✓ Gratis standaard verzending bij bestellingen boven €50',
+        'shipping.note.2': '✓ Discrete verpakking – cadeaudoos met beschermende vulling',
+        'shipping.note.3': '✓ Pakket tracking – trackingnummer per email',
+        'shipping.note.4': '✓ Verzekering – volledige verzekering inbegrepen',
+        'shipping.note.5': '✓ Retouren – 30 dagen retourrecht zonder opgaaf van reden',
+
         // FAQ
         'faq.title': 'Veelgestelde vragen',
+        'faq.category.product': '📦 Product en functies',
+        'faq.category.shipping': '🚚 Verzending en retour',
+        'faq.category.warranty': '🔧 Garantie en ondersteuning',
         'faq.q1': 'Welke tracker past in Vaulti?',
         'faq.a1': 'Vaulti is geschikt voor Apple AirTag en Samsung SmartTag. De spaarpot heeft een speciaal, discreet servicecompartiment dat eenvoudige batterijvervanging mogelijk maakt zonder de hele spaarpot uit elkaar te hoeven halen.',
         'faq.q2': 'Moet mijn kind weten van de tracker?',
@@ -1793,8 +1921,27 @@
         'guarantee.shipping.title': 'Fast shipping',
         'guarantee.shipping.desc': 'Standard 2-4 business days throughout EU. Express available for +€2.',
 
+        // Shipping & Delivery
+        'shipping.title': 'Shipping and Delivery',
+        'shipping.subtitle': 'We deliver Vaulti quickly and safely across Europe. Your personalized piggy bank arrives in perfect condition.',
+        'shipping.production.title': 'Production Time',
+        'shipping.production.desc': '2-3 business days\nEach Vaulti is 3D printed and personalized to order. Laser engraving and quality control ensure perfect execution.',
+        'shipping.delivery.title': 'Delivery Time',
+        'shipping.delivery.desc': '2-4 business days (Standard)\n1-2 business days (Express +€2)\nShipped from Boxtel, Netherlands to entire EU. Tracking included.',
+        'shipping.countries.title': 'Shipping Countries',
+        'shipping.countries.desc': 'Entire European Union\nPoland, Netherlands, Germany, Belgium, France, Italy, Spain and other EU countries. International deliveries without hidden customs costs.',
+        'shipping.note.title': '💡 Important Information',
+        'shipping.note.1': '✓ Free standard shipping on orders over €50',
+        'shipping.note.2': '✓ Discreet packaging – gift box with protective filling',
+        'shipping.note.3': '✓ Shipment tracking – tracking number via email',
+        'shipping.note.4': '✓ Insurance – full shipment insurance included',
+        'shipping.note.5': '✓ Returns – 30 days return without reason',
+
         // FAQ
         'faq.title': 'Frequently asked questions',
+        'faq.category.product': '📦 Product & Features',
+        'faq.category.shipping': '🚚 Shipping & Returns',
+        'faq.category.warranty': '🔧 Warranty & Support',
         'faq.q1': 'Which tracker fits in Vaulti?',
         'faq.a1': 'Vaulti is compatible with Apple AirTag and Samsung SmartTag. The piggy bank has a special, discreet service compartment that enables easy battery replacement without having to disassemble the entire piggy bank.',
         'faq.q2': 'Does my child need to know about the tracker?',
@@ -1911,6 +2058,13 @@
         newsletterBtn.textContent = translations['newsletter.submit'];
       }
 
+      // Update price display with new locale format
+      const priceValueEl = document.getElementById('price-value');
+      if (priceValueEl && typeof getVariantPrice === 'function' && typeof config !== 'undefined') {
+        const currentPrice = getVariantPrice(config.variant);
+        priceValueEl.textContent = formatPrice(currentPrice);
+      }
+
       localStorage.setItem('vaulti-lang', lang);
     };
 
@@ -1940,6 +2094,122 @@
 
     // Initialize translations
     applyTranslations(currentLang);
+
+    // === PRICE CONFIGURATION ===
+    /**
+     * PRICING STRATEGY & CONFIGURATION
+     *
+     * NOTE: Prices are PLACEHOLDER VALUES subject to change before launch.
+     *
+     * ESTIMATED COST STRUCTURE:
+     * - Production cost per unit: €27–45 (depending on variant and volume)
+     * - Target retail pricing: €59–89 (with 2.5× – 3× markup)
+     * - Current placeholder prices: €39.95 (Color), €49.95 (Wood)
+     *
+     * PRICING PHILOSOPHY:
+     * - Position as premium, personalized gift product
+     * - NO promotional/sale messaging (avoid "discount" perception)
+     * - Price should reflect: personalization + quality + safety feature
+     *
+     * TO UPDATE PRICES:
+     * 1. Edit PRICE_CONFIG object below
+     * 2. All UI elements will update automatically via formatPrice()
+     * 3. Update Schema.org structured data (lines 70-87)
+     * 4. Update translation keys if displaying prices in text
+     *
+     * FUTURE EXTENSIONS (not implemented yet):
+     * - Gift edition / Premium packaging upsell
+     * - Volume discounts for bulk orders
+     * - Seasonal pricing adjustments
+     * - Multi-currency support (currently EUR only)
+     */
+    const PRICE_CONFIG = {
+      variants: {
+        color: 39.95,  // Vaulti Color: 3D printed PETG/ASA
+        wood: 49.95    // Vaulti Wood: Natural plywood + premium finish
+      },
+      currency: 'EUR',
+      freeShippingThreshold: 50.00,  // Free shipping above this amount
+      expressShipping: 2.00          // Express shipping surcharge
+    };
+
+    /**
+     * SHOP INTEGRATION CONFIGURATION
+     *
+     * Configure your e-commerce platform URLs here.
+     * Currently set to placeholder - update with your actual shop URLs.
+     *
+     * Supported platforms:
+     * - Shopify: https://your-store.myshopify.com/cart/add?id=PRODUCT_ID&quantity=1
+     * - WooCommerce: https://your-site.com/checkout/?add-to-cart=PRODUCT_ID
+     * - Custom: Any URL that accepts variant/config parameters
+     */
+    const SHOP_CONFIG = {
+      enabled: false,  // Set to true when shop is ready
+      checkoutUrl: 'https://shop.vaulti.nl/checkout',  // Base checkout URL
+      cartUrl: 'https://shop.vaulti.nl/cart',          // Cart URL
+      // Product IDs for each variant (update with your platform's IDs)
+      productIds: {
+        color: 'VAULTI_COLOR_001',
+        wood: 'VAULTI_WOOD_001'
+      },
+      // API endpoints (if using custom backend)
+      api: {
+        newsletter: 'https://api.vaulti.nl/newsletter/subscribe',
+        contact: 'https://api.vaulti.nl/contact'
+      }
+    };
+
+    /**
+     * Format price using Intl.NumberFormat API
+     * Automatically adapts to current language locale
+     *
+     * @param {number} amount - Price amount to format
+     * @returns {string} Formatted price string (e.g., "€39.95", "39,95 €", "$39.95")
+     */
+    const formatPrice = (amount) => {
+      // Validate input to prevent NaN
+      if (typeof amount !== 'number' || isNaN(amount) || amount < 0) {
+        console.warn('[formatPrice] Invalid amount:', amount);
+        return 'Price unavailable';
+      }
+
+      // Locale mapping for proper currency formatting
+      const localeMap = {
+        pl: 'pl-PL',  // Polish: "39,95 €"
+        nl: 'nl-NL',  // Dutch: "€ 39,95"
+        en: 'en-US'   // English: "$39.95"
+      };
+
+      const locale = localeMap[currentLang] || 'en-US';
+
+      try {
+        return new Intl.NumberFormat(locale, {
+          style: 'currency',
+          currency: PRICE_CONFIG.currency,
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        }).format(amount);
+      } catch (error) {
+        console.error('[formatPrice] Formatting error:', error);
+        return `€${amount.toFixed(2)}`;  // Fallback to simple format
+      }
+    };
+
+    /**
+     * Get price for specific variant with validation
+     *
+     * @param {string} variant - 'color' or 'wood'
+     * @returns {number} Price amount or default fallback
+     */
+    const getVariantPrice = (variant) => {
+      const price = PRICE_CONFIG.variants[variant];
+      if (typeof price !== 'number' || isNaN(price)) {
+        console.error('[getVariantPrice] Invalid price for variant:', variant);
+        return PRICE_CONFIG.variants.color || 0;  // Fallback to color variant
+      }
+      return price;
+    };
 
     // === CONFIGURATOR ===
     const canvas = document.getElementById('preview-canvas');
@@ -2096,7 +2366,8 @@
     // Update config
     variantSelect.addEventListener('change', (e) => {
       config.variant = e.target.value;
-      priceValue.textContent = config.variant === 'color' ? '39,95 €' : '49,95 €';
+      const price = getVariantPrice(config.variant);
+      priceValue.textContent = formatPrice(price);
       saveConfig();
       drawPreview();
     });
@@ -2127,7 +2398,34 @@
 
     // Order button
     document.getElementById('order-btn').addEventListener('click', () => {
-      alert(currentLang === 'pl' ? 'Funkcja zamówienia wkrótce!' : currentLang === 'nl' ? 'Bestel functie komt binnenkort!' : 'Order function coming soon!');
+      if (SHOP_CONFIG.enabled) {
+        // Build checkout URL with configuration
+        const productId = SHOP_CONFIG.productIds[config.variant];
+        const checkoutParams = new URLSearchParams({
+          variant: config.variant,
+          product_id: productId,
+          engrave: config.engrave || '',
+          color: config.color
+        });
+
+        const checkoutUrl = `${SHOP_CONFIG.checkoutUrl}?${checkoutParams.toString()}`;
+        window.location.href = checkoutUrl;
+      } else {
+        // Shop not yet integrated - show professional message
+        const messages = {
+          pl: '🚀 Uruchamiamy sklep!\n\nZamówienia będą dostępne już wkrótce.\nZapisz się do newslettera, aby otrzymać powiadomienie o starcie sprzedaży.',
+          nl: '🚀 We lanceren de winkel!\n\nBestellingen komen binnenkort beschikbaar.\nMeld je aan voor de nieuwsbrief om een melding te ontvangen wanneer de verkoop start.',
+          en: '🚀 Launching shop soon!\n\nOrders will be available shortly.\nSubscribe to newsletter to get notified when sales start.'
+        };
+
+        alert(messages[currentLang] || messages.en);
+
+        // Scroll to newsletter section
+        const newsletterSection = document.querySelector('.newsletter');
+        if (newsletterSection) {
+          newsletterSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
     });
 
     // Load from URL params (overrides localStorage)
@@ -2144,7 +2442,8 @@
 
     // Apply loaded config to UI
     variantSelect.value = config.variant;
-    priceValue.textContent = config.variant === 'color' ? '39,95 €' : '49,95 €';
+    const initialPrice = getVariantPrice(config.variant);
+    priceValue.textContent = formatPrice(initialPrice);
     engraveInput.value = config.engrave;
 
     // Set active color swatch
@@ -2160,7 +2459,6 @@
 
     // === STICKY CTA ===
     const stickyCta = document.getElementById('sticky-cta');
-    let lastScroll = 0;
 
     window.addEventListener('scroll', () => {
       const currentScroll = window.pageYOffset;
@@ -2170,8 +2468,6 @@
       } else {
         stickyCta.classList.remove('visible');
       }
-
-      lastScroll = currentScroll;
     });
 
     // === NEWSLETTER FORM ===
